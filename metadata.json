@@ -1,0 +1,6 @@
+{
+  "name": "You Against You Fitness Center",
+  "description": "A highly cinematic, professional fitness website for You Against You Fitness Center in Bengaluru. Features customized athletic programs, dynamic opening hours, transformation portfolios, a fitness blog, and direct WhatsApp session booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

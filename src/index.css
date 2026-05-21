@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-lime-400: #CFFF04;
+  --color-lime-300: #E2FF4D;
+  --color-lime-500: #BCE600;
+  --color-lime-950: #141A00;
+  --color-zinc-950: #0A0A0A;
+  --color-zinc-900: #161616;
+  --color-zinc-800: #242424;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #0A0A0A;
+  color: #f5f5f5;
+}
+
+/* Custom glow filters and animations for high-end cinematic style */
+.glow-lime {
+  text-shadow: 0 0 15px rgba(207, 255, 4, 0.4), 0 0 30px rgba(207, 255, 4, 0.15);
+}
+
+.glow-box-lime {
+  box-shadow: 0 0 25px rgba(207, 255, 4, 0.2);
+}
+
+.bg-dark-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #262626;
+}
